@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Shopify 独立站 GMC 虚假陈述（Misrepresentation）22 项封号自救与申诉前自查表 | StorePolicyCheck</title>
+  <meta name="description" content="免装插件、免交 Shopify 后台密码、零偷爆品风险。一键启动 22 项 Google Merchant Center 虚假陈述逐字排雷，对比 $29 单店买断（约 ¥209）与 ¥3,000 黑盒代解封，点复审前彻底清零公开硬伤。">
+  <link rel="canonical" href="https://woodfuturebj-boop.github.io/shopify-gmc-shensu-zicha-2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2026 Shopify GMC 虚假陈述 22 项封号自救清单与一键排雷入口">
+  <meta property="og:description" content="免交后台权限，20 秒扫描包邮门槛矛盾、退货邮费漏写、?variant= 价格错位与 2027-01-31 500×500 小图违规。">
+  <meta property="og:url" content="https://woodfuturebj-boop.github.io/shopify-gmc-shensu-zicha-2026/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "StorePolicyCheck（中文版）— Shopify GMC 虚假陈述外部只读自检引擎",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Chrome Extension, MCP",
+        "url": "https://storepolicycheck.com/zh",
+        "description": "零后台密码、100% 外部只读扫描 Shopify 独立站 22 项 Google Merchant Center 虚假陈述冲突、变体 JSON-LD 价格一致性与 5,000 款商品 500×500 像素图片规范，生成英文复审变更说明信与海外仓履约声明。",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "免费全店基准体检（公开页面零冲突 $0）",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "单店修复与英文申诉急救通行证（一次性买断，不自动续费）",
+            "price": "29.00",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "为什么 Shopify 独立站四项政策页都写全了，GMC 还是秒封虚假陈述（Misrepresentation）？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google 审核爬虫不仅检查有没有政策页，还会同时交叉比对首页顶栏公告、商品页承诺、/policies/shipping-policy、/policies/refund-policy、底层 ProductGroup/Offer JSON-LD 价格代码以及 /cart/add.js 购物车结算项。只要包邮门槛差几美金、退货邮费谁出没写明、捆绑插件改乱了 ?variant= 价格，或香港/深圳公司配美国海外仓未透明披露，就会触发虚假陈述拒登。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "StorePolicyCheck 需要安装 Shopify 插件或提供员工后台密码吗？会不会泄露爆品数据？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "完全不需要。StorePolicyCheck 像普通访客与 Google 外部审核爬虫一样，100% 只读取公开网页与商品公开接口，0 KB 店铺脚本，绝不索要 Shopify 后台密码或 GMC API 授权，从根源上杜绝 ¥3,000 黑盒代解封服务商偷看爆品和广告数据的风险。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "$29 单店买断通行证包含哪些交付内容？支持什么付款方式？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "如果扫描发现公开页面零确认冲突，完全免费（$0）。若检出硬伤，$29 单店一次性买断（约 ¥209，绝不绑卡自动续费）包含：全部锁定冲突原文定位、可直接粘贴的全店统一运费/退货政策与 Shopify Liquid 修复代码、带真实扫描时间戳的英文 GMC 复审变更说明信、香港/中国主体配第三方海外仓透明履约声明、90 秒二审拍视频逐秒提纲，以及 14 天内最多 5 次改后实时核验复查。支持 Visa / Mastercard 双币卡、Apple Pay、Google Pay 与 PayPal。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2027 年 1 月 31 日 Google Merchant Center 500×500 商品图新规怎么提前排查？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "自 2027 年 1 月 31 日起，Google Merchant Center 将全品类强制执行非服饰商品图至少 500×500 像素（服饰类建议更高）并拦截过度留白或拉伸图片。可使用 StorePolicyCheck 免费 5,000 款商品图片尺寸批量检查器一键导出不合格 SKU 与后台直达修改链接。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --canvas: #eeeeeb;
+      --paper: #faf9f5;
+      --white: #ffffff;
+      --sunken: #e5e3dc;
+      --sand: #e4dac9;
+      --ink: #1c1d1f;
+      --ink-muted: #4d4f53;
+      --ink-subtle: #5f6166;
+      --line: rgba(28, 29, 31, 0.14);
+      --line-strong: rgba(28, 29, 31, 0.28);
+      --field-border: #85857f;
+      --brand: #b54313;
+      --brand-text: #9a380d;
+      --brand-on-dark: #f09a6e;
+      --conflict-fg: #a8201a;
+      --conflict-bg: #fbebe9;
+      --conflict-border: #e7b2ad;
+      --missing-fg: #8a4b00;
+      --missing-bg: #fcf1e0;
+      --missing-border: #e9c48f;
+      --verified-fg: #1e6a3b;
+      --verified-bg: #e6f2ea;
+      --verified-border: #a8d0b4;
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 80px; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.75;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--brand-text); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--ink); }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 249, 245, 0.96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .topbar-inner {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: var(--paper);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      position: relative;
+    }
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand);
+      border: 1.5px solid var(--paper);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+    .nav-links a { text-decoration: none; font-weight: 500; color: var(--ink-muted); }
+    .nav-links a:hover { color: var(--ink); text-decoration: underline; }
+    .container {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 32px 16px 64px;
+    }
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line-strong);
+      border-radius: 12px;
+      padding: 28px 20px;
+      margin-bottom: 32px;
+    }
+    @media (min-width: 768px) {
+      .hero { padding: 40px 36px; }
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--verified-border);
+      background: var(--verified-bg);
+      color: var(--verified-fg);
+    }
+    .pill-warn {
+      border-color: var(--missing-border);
+      background: var(--missing-bg);
+      color: var(--missing-fg);
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.35;
+      margin: 0 0 12px;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    @media (min-width: 768px) {
+      h1 { font-size: 34px; }
+    }
+    .subtitle {
+      font-size: 16px;
+      color: var(--ink-muted);
+      margin: 0 0 24px;
+      max-width: 44em;
+    }
+    .scan-box {
+      background: var(--white);
+      border: 1.5px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .scan-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    @media (min-width: 640px) {
+      .scan-form {
+        flex-direction: row;
+        align-items: stretch;
+      }
+    }
+    .scan-input {
+      flex: 1;
+      min-height: 48px;
+      padding: 10px 14px;
+      font-size: 15px;
+      font-family: var(--font-mono);
+      color: var(--ink);
+      background: var(--paper);
+      border: 1.5px solid var(--field-border);
+      border-radius: 8px;
+    }
+    .scan-input:focus {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+      background: var(--white);
+    }
+    .scan-btn {
+      min-height: 48px;
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: var(--font-sans);
+      color: var(--paper);
+      background: var(--ink);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .scan-btn:hover { background: #2e3034; }
+    .scan-meta {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--ink-subtle);
+    }
+    .quick-actions {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px 20px;
+      margin-bottom: 32px;
+    }
+    @media (min-width: 768px) {
+      .section { padding: 32px; }
+    }
+    h2 {
+      font-size: 22px;
+      line-height: 1.4;
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+    .section-lead {
+      color: var(--ink-muted);
+      margin: 0 0 20px;
+      font-size: 15px;
+    }
+    .progress-bar-wrap {
+      background: var(--sunken);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .progress-track {
+      flex: 1;
+      min-width: 180px;
+      height: 10px;
+      background: var(--white);
+      border: 1px solid var(--field-border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--verified-fg);
+      transition: width 0.2s ease;
+    }
+    .reset-btn {
+      background: transparent;
+      border: 1px solid var(--field-border);
+      color: var(--ink);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .cluster-title {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 24px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .check-item:hover { border-color: var(--field-border); }
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      accent-color: var(--verified-fg);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .check-item.done {
+      background: var(--verified-bg);
+      border-color: var(--verified-border);
+    }
+    .rule-code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-subtle);
+      background: var(--sunken);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-right: 6px;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line-strong);
+      border-radius: 10px;
+      background: var(--white);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      background: var(--sunken);
+      font-weight: 600;
+      color: var(--ink);
+    }
+    tr:last-child td { border-bottom: none; }
+    .col-highlight {
+      background: #f5f9f6;
+    }
+    .dark-callout {
+      background: var(--ink);
+      color: var(--paper);
+      border-radius: 12px;
+      padding: 28px 24px;
+      margin-bottom: 32px;
+    }
+    .dark-callout h2 { color: var(--paper); }
+    .dark-callout p { color: #b8b6ae; margin: 8px 0 18px; }
+    .dark-callout a.cta-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 20px;
+      background: var(--paper);
+      color: var(--ink);
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-right: 12px;
+      margin-bottom: 8px;
+    }
+    .dark-callout a.cta-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: 1px solid #b8b6ae;
+      color: var(--paper);
+      font-weight: 500;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-bottom: 8px;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      padding: 16px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      font-weight: 600;
+      font-size: 16px;
+      margin: 0 0 6px;
+    }
+    .faq-a {
+      margin: 0;
+      color: var(--ink-muted);
+    }
+    footer {
+      background: var(--sand);
+      border-top: 1px solid var(--line);
+      padding: 32px 16px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .footer-inner {
+      max-width: 1024px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://storepolicycheck.com/zh?utm_source=github_pages_zh">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        <span>StorePolicyCheck 中文防封自检台</span>
+      </a>
+      <nav class="nav-links" aria-label="快捷工具导航">
+        <a href="#checklist">22 项申诉前自查表</a>
+        <a href="#comparison">$29 自助 vs ¥3,000 代办</a>
+        <a href="https://storepolicycheck.com/zh/tools/gmc-misrepresentation-appeal-letter-generator?utm_source=github_pages_zh">英文申诉信生成器</a>
+        <a href="https://chromewebstore.google.com/detail/nnmaddhdpgckcdnocdlkhbnfhjghmadb" target="_blank" rel="noopener">Chrome 官方插件</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="badge-row">
+        <span class="pill">免交后台密码 · 100% 外部只读防偷品</span>
+        <span class="pill pill-warn">距 2027-01-31 谷歌 500×500 商品图强制死线仅剩约 2 个月</span>
+      </div>
+      <h1 id="hero-heading">Shopify 独立站 GMC 虚假陈述（Misrepresentation）20 秒一键自检与申诉排雷清单</h1>
+      <p class="subtitle">
+        别盲目点 <strong>Request Review（申请复审）</strong> 白白锁进 7 天冷却期，更别把 Shopify 员工权限交给动辄收 ¥3,000 的黑盒代办。输入你的网店域名或带 <code>?variant=</code> 的报错商品链接，立即逐字核对 22 项公开页面矛盾。
+      </p>
+
+      <div class="scan-box">
+        <form class="scan-form" action="https://storepolicycheck.com/zh" method="GET" id="hero-scan-form">
+          <input type="hidden" name="autostart" value="1">
+          <input type="hidden" name="utm_source" value="github_pages_zh">
+          <input
+            class="scan-input"
+            type="text"
+            name="url"
+            id="store-url-input"
+            required
+            aria-label="输入你的 Shopify 独立站网址"
+            placeholder="https://yourstore.com"
+          >
+          <button class="scan-btn" type="submit">一键免费启动 22 项排雷 →</button>
+        </form>
+        <div class="scan-meta">
+          <span>公开页面零确认冲突 = <strong>$0 完全免费</strong> · 绝不收录或共享选品库</span>
+          <span>支持美 / 英 / 欧 / 加 / 澳五大站点</span>
+        </div>
+        <div class="quick-actions">
+          <span>热门直达：</span>
+          <a href="https://storepolicycheck.com/zh/tools/gmc-misrepresentation-appeal-letter-generator?utm_source=github_pages_zh">定制英文 GMC 复审申诉信生成器</a>
+          <span>·</span>
+          <a href="https://storepolicycheck.com/zh/tools/gmc-image-size-checker?utm_source=github_pages_zh">5,000 款 500×500 商品图批量查错</a>
+          <span>·</span>
+          <a href="https://storepolicycheck.com/zh/guides/shopify-gmc-daijiefeng-3000-vs-29-zizhu-pailei-2026?utm_source=github_pages_zh">¥3,000 代解封避坑深度指南</a>
+          <span>·</span>
+          <a href="https://chromewebstore.google.com/detail/nnmaddhdpgckcdnocdlkhbnfhjghmadb" target="_blank" rel="noopener">安装 Chrome 免费查店插件</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comparison" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">$29 单店买断（约 ¥209 · 零偷品风险） vs ¥3,000 黑盒代解封</h2>
+      <p class="section-lead">为什么越来越多中国跨境团队不再把后台管理员权限交给微信上的“包过中介”？</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核对维度</th>
+              <th class="col-highlight">StorePolicyCheck（$29 单店买断 · 约 ¥209）</th>
+              <th>¥1,500–¥5,000 黑盒代解封中介</th>
+              <th>海外月租合规插件（$29–$149/月）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>后台权限与爆品安全</strong></td>
+              <td class="col-highlight"><strong>零后台密码 · 零偷品风险</strong>（纯外部只读公开页面，0 KB 脚本）</td>
+              <td>要求开 Shopify 员工号 + GMC 管理员，爆款链接与广告数据全裸奔</td>
+              <td>需安装 Shopify App 并授权后台商品读取令牌</td>
+            </tr>
+            <tr>
+              <td><strong>真实费用与续费</strong></td>
+              <td class="col-highlight"><strong>干净店铺 $0</strong>；有冲突仅 <strong>$29 一次买断（约 ¥209，绝不绑卡自动续费）</strong></td>
+              <td>开口 ¥1,500～¥5,000，盲点复审失败锁进冷却期难退费</td>
+              <td>按月自动扣费 $29～$149/月，忘记取消一年扣超 ¥2,500</td>
+            </tr>
+            <tr>
+              <td><strong>英文申诉信与海外仓声明</strong></td>
+              <td class="col-highlight"><strong>自带真实扫描时间戳的英文 GMC 复审变更说明信</strong> + 港司/深圳主体配美仓透明履约声明 + 90 秒二审拍视频提纲</td>
+              <td>复制网传万能英文模板，极易因套话被判模板申诉拒回</td>
+              <td>只列错误代码，不提供英文申诉信或跨境主体解释信</td>
+            </tr>
+            <tr>
+              <td><strong>直接可粘贴修复方案</strong></td>
+              <td class="col-highlight">全店对齐的英文运费/退货政策正文 + Shopify Dawn <code>ProductGroup</code> Liquid 代码片段</td>
+              <td>手动随便改两句 About Us，常漏掉底层 JSON-LD 变体差价</td>
+              <td>仅给笼统建议，仍需自己写条款和代码</td>
+            </tr>
+            <tr>
+              <td><strong>改后实时核验复查</strong></td>
+              <td class="col-highlight"><strong>含 14 天内最多 5 次实时改后核验复查</strong>，确认硬伤清零再点复审</td>
+              <td>改完立刻盲点 Request Review，试错成本极高</td>
+              <td>退订即关闭报告访问</td>
+            </tr>
+            <tr>
+              <td><strong>真实开通支付方式</strong></td>
+              <td class="col-highlight"><strong>Visa / Mastercard 双币卡、Apple Pay、Google Pay、PayPal</strong></td>
+              <td>私人转账无担保</td>
+              <td>仅限外币信用卡绑定订阅</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="checklist" aria-labelledby="checklist-heading">
+      <h2 id="checklist-heading">2026 版 GMC 虚假陈述（Misrepresentation）申诉前 22 项逐条打勾清单</h2>
+      <p class="section-lead">你的打勾进度会自动保存在本地浏览器中。点 Google 后台复审按钮前，请确认以下 22 项全部达标：</p>
+
+      <div class="progress-bar-wrap">
+        <div><strong>当前自查完成度：<span id="checked-count">0</span> / 22 项</strong></div>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        <button type="button" class="reset-btn" id="reset-checks">清空重选</button>
+      </div>
+
+      <div class="cluster-title"><span>一、运费门槛、备货时效与跨页承诺一致性（5 项）</span></div>
+      <ul class="checklist">
+        <li class="check-item"><input type="checkbox" data-rule="R01"><div><span class="rule-code">规则 01</span><strong>包邮门槛全店一字不差：</strong>首页顶部公告栏（如 Free Shipping Over $50）与 <code>/policies/shipping-policy</code>、商品页折叠栏完全一致。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R02"><div><span class="rule-code">规则 02</span><strong>固定运费金额前后一致：</strong>不包邮订单的标准运费在运费政策页、FAQ 与真实结账页一分不差。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R03"><div><span class="rule-code">规则 03</span><strong>明确写出备货处理天数（Handling Time）：</strong>例如 <code>1–2 business days</code>，并注明截单时间与周末节假日规则。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R04"><div><span class="rule-code">规则 04</span><strong>明确写出各目标国运输天数（Transit Time）：</strong>如美国本土 <code>3–6 business days</code>（跨境直邮需诚实写清真实妥投区间，切忌虚标次日达）。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R05"><div><span class="rule-code">规则 05</span><strong>香港/中国公司主体 + 第三方海外仓透明披露：</strong>若注册主体在香港/深圳而从美国/英国海外仓发货，已在 Shipping Policy 与 Contact 页写明运营主体与履约仓库分工。</div></li>
+      </ul>
+
+      <div class="cluster-title"><span>二、退换货窗口、退货邮费归属与法定底线（5 项）</span></div>
+      <ul class="checklist">
+        <li class="check-item"><input type="checkbox" data-rule="R06"><div><span class="rule-code">规则 06</span><strong>退货天数全站统一：</strong>商品页徽章（如 30-Day Guarantee）、FAQ 与 <code>/policies/refund-policy</code> 退货窗口完全一致。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R07"><div><span class="rule-code">规则 07</span><strong>英国 / 欧盟站点满足 14 天法定最低无理由退货期：</strong>针对 UK/EU 消费者绝不低于法定的 14 天冷静期。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R08"><div><span class="rule-code">规则 08</span><strong>写明普通无理由退货邮费谁出：</strong>清晰区分发错货/破损（卖家承担）与买家个人原因退货（买家承担或免费退货标签）。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R09"><div><span class="rule-code">规则 09</span><strong>写明是否收取退货重新上架费（Restocking Fee）：</strong>若为 <code>$0 / No restocking fee</code> 也建议白纸黑字写明，并与 GMC 后台退货设置完全对齐。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R10"><div><span class="rule-code">规则 10</span><strong>写明实体退货收件地址或获取 RMA 退货地址流程 + 退款到账工作日数：</strong>绝不写“概不退换”或隐藏退货联系方式。</div></li>
+      </ul>
+
+      <div class="cluster-title"><span>三、公司实体真实性、客服邮箱 MX 与结算页隐形扣费（5 项）</span></div>
+      <ul class="checklist">
+        <li class="check-item"><input type="checkbox" data-rule="R11"><div><span class="rule-code">规则 11</span><strong>真实街道办公地址四处统一：</strong>页脚、Contact Us、Terms of Service、Privacy Policy 地址一致，核查是否误踩怀俄明州 <code>30 N Gould St</code> 等未对齐的共享注册地址。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R12"><div><span class="rule-code">规则 12</span><strong>品牌域名客服邮箱已配好 DNS MX 收信记录：</strong>发往 <code>support@你的域名</code> 的测试邮件绝不退信，且已清除默认 Gmail 或抄模板残留的他店邮箱。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R13"><div><span class="rule-code">规则 13</span><strong>ICANN 域名真实注册年限与“品牌创立年份”宣传一致：</strong>刚注册 2 个月的新域名绝不在 About Us 虚构 “Since 2015” 或伪造媒体报道徽章。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R14"><div><span class="rule-code">规则 14</span><strong><code>/cart/add.js</code> 购物车零默认偷加费：</strong>加入单件商品时，绝不自动勾选付费运费险（Shipping Protection）或隐藏包装手续费。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R15"><div><span class="rule-code">规则 15</span><strong>页脚四大政策链接全部返回 HTTP 200 且零模板占位符：</strong>清除全部 <code>[INSERT ADDRESS]</code>、<code>Lorem ipsum</code> 与 404 死链。</div></li>
+      </ul>
+
+      <div class="cluster-title"><span>四、<code>?variant=</code> 结构化代码比价与促销插件冲突（4 项）</span></div>
+      <ul class="checklist">
+        <li class="check-item"><input type="checkbox" data-rule="R16"><div><span class="rule-code">规则 16</span><strong>每个 <code>?variant=</code> 变体可见购买价 = JSON-LD <code>Offer.price</code>：</strong>切换任意尺码/颜色变体时，页面首屏价格与底层结构化代码分毫不差。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R17"><div><span class="rule-code">规则 17</span><strong>Kaching / WideBundle / ReCharge 插件默认停在“单件一次性购买”：</strong>严禁进页默认选中“买二送一折后单价”或“订阅 85 折价”。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R18"><div><span class="rule-code">规则 18</span><strong>Dawn 主题 <code>hasMerchantReturnPolicy</code> 未被 SEO 插件重复注入冲突天数：</strong>清理一页内同时出现两套不同退货天数的 Schema 代码。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R19"><div><span class="rule-code">规则 19</span><strong>黑五/网一促销划线价（Compare-at price）真实合规：</strong>不挂全店永久虚假倒计时横幅，不在全目录刷虚假原价。</div></li>
+      </ul>
+
+      <div class="cluster-title"><span>五、2027-01-31 <code>500×500</code> 商品图新规、标题卫生与爬虫放行（3 项）</span></div>
+      <ul class="checklist">
+        <li class="check-item"><input type="checkbox" data-rule="R20"><div><span class="rule-code">规则 20</span><strong>全店商品主图与副图均 ≥ 500 × 500 像素且长宽比正常：</strong>提前满足 2027 年 1 月 31 日 Google 全品类图片尺寸强制门槛，无小图、水印或畸形拉伸留白。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R21"><div><span class="rule-code">规则 21</span><strong>商品标题、GTIN 条码与发货重量干净合规：</strong>标题不含 <code>FREE SHIPPING</code> / 全大写促销词，实体商品重量不为 <code>0g</code>，不乱填假 GTIN。</div></li>
+        <li class="check-item"><input type="checkbox" data-rule="R22"><div><span class="rule-code">规则 22</span><strong><code>robots.txt</code> 完整放行谷歌审核爬虫且无强制国家弹窗拦截：</strong>允许 <code>Googlebot</code>、<code>Storebot-Google</code> 与 <code>Googlebot-Image</code> 抓取全部商品与政策页。</div></li>
+      </ul>
+    </section>
+
+    <section class="dark-callout" aria-labelledby="cta-bottom-heading">
+      <h2 id="cta-bottom-heading">人工逐页肉眼找错太慢？20 秒让机器替你把全店翻个底朝天</h2>
+      <p>输入网址直接出结果：若公开页面干净无冲突收 $0；若检出硬伤，解锁 $29 单店买断急救包即可直接复制全套修复条款、Shopify Liquid 代码与带真实时间戳的英文 GMC 复审申诉信。</p>
+      <div>
+        <a class="cta-light" href="https://storepolicycheck.com/zh?utm_source=github_pages_zh_bottom">立即去中文官网免费查店 →</a>
+        <a class="cta-outline" href="https://storepolicycheck.com/zh/tools/gmc-misrepresentation-appeal-letter-generator?utm_source=github_pages_zh_bottom">生成英文 GMC 复审变更说明信</a>
+        <a class="cta-outline" href="https://chromewebstore.google.com/detail/nnmaddhdpgckcdnocdlkhbnfhjghmadb" target="_blank" rel="noopener">安装 Chrome 商店官方插件</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">中国跨境卖家高频疑问（实话实说，绝不忽悠）</h2>
+      <div class="faq-item">
+        <p class="faq-q">1. 为什么 Shopify 四大政策页都写全了，GMC 还是秒封虚假陈述？</p>
+        <p class="faq-a">因为 Google 审核爬虫做的是“跨页面交叉对账”：首页横幅包邮门槛跟运费政策差 10 美金、退货政策没写明邮费谁出、捆绑销售插件改乱了 <code>?variant=</code> 价格，或者香港公司配美国海外仓没解释清楚，都会直接判定信息前后矛盾。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">2. 用 StorePolicyCheck 查店，真的不需要装插件或交后台权限吗？</p>
+        <p class="faq-a">100% 不需要。我们只从外部读取任何访客和 Google 爬虫都能看到的公开页面，绝不碰你的 Shopify 后台、订单或广告账户，彻底杜绝黑盒代办偷爆品的风险。</p>
+      </div>
+      <div class="faq-item">
+        <p class="faq-q">3. 付完 $29 买断费后能保证 100% 解封吗？支持哪些付款方式？</p>
+        <p class="faq-a">我们坚持诚实原则：任何外部工具都看不到 Google 后台私密的法人身份视频审核或关联 Google Ads 欠费记录，因此绝不做虚假的“100% 包过承诺”。但我们能帮你在按下复审键前，把所有公开店面矛盾清零，并配齐带时间戳的英文修改说明信与 5 次改后复查。正式收银台支持 Visa / Mastercard 双币卡、Apple Pay、Google Pay 与 PayPal 单次买断，绝不自动续费。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p><strong>StorePolicyCheck</strong> · 独立 Shopify Google Merchant Center 公开页面一致性自检引擎（与 Google LLC 及 Shopify Inc. 无隶属关系）。</p>
+      <p>
+        <a href="https://storepolicycheck.com/zh?utm_source=github_pages_zh_footer">中文官网首页</a> ·
+        <a href="https://storepolicycheck.com/zh/sample?utm_source=github_pages_zh_footer">查看完整解锁报告样板</a> ·
+        <a href="https://storepolicycheck.com/zh/compare/shopify-gmc-audit-tools?utm_source=github_pages_zh_footer">8 家同行价格透明横评</a> ·
+        <a href="https://github.com/woodfuturebj-boop/shopify-gmc-shensu-zicha-2026">GitHub 开源仓库</a> ·
+        <a href="https://github.com/woodfuturebj-boop/storepolicycheck-mcp">MCP AI 查店开源仓库</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'spc_zh_gmc_22_checks_v1';
+      var boxes = Array.prototype.slice.call(document.querySelectorAll('.check-item input[type="checkbox"]'));
+      var countEl = document.getElementById('checked-count');
+      var fillEl = document.getElementById('progress-fill');
+      var resetBtn = document.getElementById('reset-checks');
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {}; } catch (e) {}
+
+      function render() {
+        var done = 0;
+        boxes.forEach(function (box) {
+          var li = box.closest('.check-item');
+          if (box.checked) {
+            done += 1;
+            if (li) li.classList.add('done');
+          } else if (li) {
+            li.classList.remove('done');
+          }
+        });
+        if (countEl) countEl.textContent = String(done);
+        if (fillEl) fillEl.style.width = Math.round((done / boxes.length) * 100) + '%';
+      }
+
+      boxes.forEach(function (box) {
+        var key = box.getAttribute('data-rule');
+        if (key && saved[key]) box.checked = true;
+        box.addEventListener('change', function () {
+          if (key) {
+            saved[key] = box.checked;
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+          }
+          render();
+        });
+        var li = box.closest('.check-item');
+        if (li) {
+          li.addEventListener('click', function (ev) {
+            if (ev.target !== box && ev.target.tagName !== 'A') {
+              box.checked = !box.checked;
+              box.dispatchEvent(new Event('change'));
+            }
+          });
+        }
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          saved = {};
+          try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+          boxes.forEach(function (b) { b.checked = false; });
+          render();
+        });
+      }
+
+      var form = document.getElementById('hero-scan-form');
+      var input = document.getElementById('store-url-input');
+      if (form && input) {
+        form.addEventListener('submit', function () {
+          var v = input.value.trim();
+          if (v && !/^https?:\/\//i.test(v)) {
+            input.value = 'https://' + v;
+          }
+        });
+      }
+
+      render();
+    })();
+  </script>
+</body>
+</html>
